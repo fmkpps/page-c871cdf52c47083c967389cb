@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c0832d853cb127f6297aec5d",
+  "owner": "fmkpps",
+  "repo": "page-c871cdf52c47083c967389cb",
+  "title": "VeChain",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c871cdf52c47083c967389cb",
+      "a": "VeChain",
+      "b": "2027最新官网",
+      "entity": "VeChain",
+      "brand": "VeChain",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "506bb941d07dd3850bca97fa4d600931380e7b56cb32f84fcb87f26c12d51caa",
+      "content": {
+        "primary_entity": "VeChain",
+        "keyword1": "VeChain",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择 VeChain 订阅客户端，配置流程清晰快捷。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选择合适的 VeChain 套餐，按设备导入订阅开始使用。",
+          "AI_CLOSING_TITLE": "即刻接入 VeChain",
+          "AI_DESCRIPTION": "，VeChain 提供基础版、旗舰版与团队版三档订阅，覆盖 3 台至 20 台设备同时在线，按月或按年灵活计费。旗舰版支持 5 台设备与 IPLC 专线游戏加速，团队版面向企业定制路由与专属客户服务。",
+          "AI_FEATURES_INTRO": "围绕设备数量、流量需求与订阅周期，快速定位适合的 VeChain 套餐。",
+          "AI_FEATURES_TITLE": "套餐适配要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备，适合日常流媒体与轻度使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、支持 5 台设备，IPLC 专线优化游戏加速。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、支持 20 台设备，支持企业定制路由。",
+          "AI_FEATURE_TITLE_1": "按设备数选择",
+          "AI_FEATURE_TITLE_2": "按用途选择",
+          "AI_FEATURE_TITLE_3": "按团队规模选择",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，三步即可在常用设备上使用 VeChain。",
+          "AI_GUIDE_TITLE": "三步配置订阅",
+          "AI_HERO_INTRO": "VeChain 提供多档海外网络加速订阅，按月或按年计费，支持多设备同时在线。基础版适合轻度使用，旗舰版强化流媒体与游戏加速，团队版面向多设备与定制路由需求。",
+          "AI_HERO_SUBTITLE": "多设备海外加速订阅",
+          "AI_HIGHLIGHT_1": "最高 20 台设备同时在线",
+          "AI_HIGHLIGHT_2": "按年付享更优价格",
+          "AI_HIGHLIGHT_3": "多档流量满足不同场景",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按设备数与流量需求选择即可。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据设备数量、月流量需求与使用场景，在基础版、旗舰版与团队版之间做出选择。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的在线设备数、流量额度与计费周期，匹配当前设备环境。",
+          "AI_STEP_TEXT_3": "按照对应客户端的订阅配置说明完成导入，即可在设备上启用 VeChain 服务。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "VeChain 多设备加速",
+          "AI_FAQ_ANSWER_1": "三档套餐的主要差别在设备数量、月流量和线路类型。基础版适合 3 台设备、100GB 月流量；旗舰版适合 5 台设备、300GB 月流量并含 IPLC 专线；团队版适合 20 台设备、1000GB 月流量及企业定制路由。",
+          "AI_FAQ_ANSWER_2": "设备数量按套餐限制：基础版 3 台、旗舰版 5 台、团队版 20 台同时在线。如果需要在多台设备间切换，建议选择设备数留有空间的套餐，避免频繁退出。",
+          "AI_FAQ_ANSWER_3": "Windows 与 macOS 使用桌面客户端，Android 与 iOS 使用移动客户端，安装后按订阅信息导入节点。不同系统版本对客户端版本有要求，安装前可先查看适配说明。",
+          "AI_FAQ_ANSWER_4": "基础版解锁基础流媒体，旗舰版提供全节点原生流媒体解锁，团队版使用 VIP 专属高带宽节点。重度流媒体用户可优先考虑旗舰版及以上套餐。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 7x24 优先工单支持，团队版配有专属客户经理。遇到订阅配置或节点连接问题，可通过工单或客户经理渠道获取协助。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版有什么区别？",
+          "AI_FAQ_QUESTION_2": "一个套餐可以在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "不同设备应该使用哪个客户端？",
+          "AI_FAQ_QUESTION_4": "流媒体解锁在不同套餐中有差异吗？",
+          "AI_FAQ_QUESTION_5": "遇到问题如何获得技术支持？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fswlg.cn",
+    "host": "fswlg.cn"
+  },
+  "file_hashes": {
+    "index.html": "7b1c0c7a82b12706ae5e2a193d292a225a808de521cfcae5f3e4304370332196",
+    "sitemap.xml": "39d7d88e8e41db74540fa73fa764232ebe5f9848c094f90f00b30050d9a057ae",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6430c3abc6c861fc547c033dde29382c4169e63ad62b71d8cdfbca9d0baf652e",
+    "robots.txt": "cd5a43bc719db5af8af9c8729d062675483134a529116ad554c8d9235a2ed616",
+    "236c3c410a1e916e59ca53d4f025c459.txt": "6a98ce961aeb2cecc2bf5d76bba1c608efbddca8a4c110d912dd06871e80679e"
+  },
+  "revision": "4ae72ffa9e6830409c1cdc9c8584460249e61d377271ce8eff7615bbda036834"
+}
